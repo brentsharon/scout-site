@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scout — Best price on anything you see on TV</title>
+  <meta name="description" content="See a product in a TV ad, capture it with your phone, and Scout finds the cheapest price across major retailers. No checkout, no card details, just the deal." />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --panel: #161a21;
+      --text: #e8ebf0;
+      --muted: #9aa3b2;
+      --accent: #5b8cff;
+      --line: #232a34;
+      --radius: 14px;
+      --max: 960px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    header {
+      border-bottom: 1px solid var(--line);
+      position: sticky; top: 0;
+      background: rgba(15, 17, 21, 0.85);
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; }
+    .brand .dot {
+      width: 20px; height: 20px; border-radius: 6px;
+      background: linear-gradient(135deg, var(--accent), #8a6bff);
+    }
+    .nav a.navlink { color: var(--muted); font-size: 0.95rem; margin-left: 22px; }
+    .nav a.navlink:hover { color: var(--text); text-decoration: none; }
+    .hero { padding: 96px 0 72px; }
+    .pill {
+      display: inline-block; font-size: 0.8rem; color: var(--accent);
+      border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; margin-bottom: 22px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.1; margin: 0 0 18px; letter-spacing: -0.02em; }
+    .lead { font-size: 1.2rem; color: var(--muted); max-width: 620px; margin: 0 0 32px; }
+    .cta { display: inline-block; background: var(--accent); color: #fff; padding: 12px 22px; border-radius: 10px; font-weight: 600; }
+    .cta:hover { text-decoration: none; opacity: 0.92; }
+    section { padding: 64px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 1.6rem; margin: 0 0 8px; letter-spacing: -0.01em; }
+    .section-sub { color: var(--muted); margin: 0 0 36px; }
+    .grid { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+    .card .step { font-size: 0.85rem; color: var(--accent); font-weight: 600; margin-bottom: 8px; }
+    .card h3 { margin: 0 0 6px; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .disclosure { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+    .disclosure p { color: var(--muted); margin: 0 0 12px; }
+    .disclosure p:last-child { margin-bottom: 0; }
+    footer { border-top: 1px solid var(--line); padding: 40px 0 64px; color: var(--muted); font-size: 0.92rem; }
+    footer .row { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand"><span class="dot"></span> Scout</div>
+      <nav>
+        <a class="navlink" href="#how">How it works</a>
+        <a class="navlink" href="#why">Why Scout</a>
+        <a class="navlink" href="#money">How we make money</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <span class="pill">In active development</span>
+      <h1>The best price on anything you see on TV.</h1>
+      <p class="lead">
+        See a product in a TV ad, capture it with your phone, and Scout finds the
+        cheapest price across major retailers. No checkout inside Scout, no card
+        details, just the deal and a link straight into the app you already use.
+      </p>
+      <a class="cta" href="#how">See how it works</a>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <p class="section-sub">Three steps, a few seconds, from "I want that" to the best price.</p>
+        <div class="grid">
+          <div class="card">
+            <div class="step">Step 1</div>
+            <h3>Capture</h3>
+            <p>Point your phone at the ad or a still and capture the product you just saw.</p>
+          </div>
+          <div class="card">
+            <div class="step">Step 2</div>
+            <h3>Recognize</h3>
+            <p>Scout identifies the product and shows you the top matches, so you confirm the right one in a tap.</p>
+          </div>
+          <div class="card">
+            <div class="step">Step 3</div>
+            <h3>Best price</h3>
+            <p>Scout compares prices across retailers and links you straight into the app you already buy from.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="wrap">
+        <h2>Why Scout</h2>
+        <p class="section-sub">Built to be on your side, not the retailer's.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Unbiased</h3>
+            <p>We show the genuine cheapest price across all retailers, not whoever pays us the most.</p>
+          </div>
+          <div class="card">
+            <h3>Private</h3>
+            <p>Scout never handles your card or your checkout. You buy in the retailer's own app, with the payment you already trust.</p>
+          </div>
+          <div class="card">
+            <h3>No pressure</h3>
+            <p>Save products to a list and get a nudge only when the price actually drops.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="money">
+      <div class="wrap">
+        <h2>How Scout makes money</h2>
+        <p class="section-sub">In plain terms, because trust is the whole point.</p>
+        <div class="disclosure">
+          <p>
+            Scout earns a small commission when you buy through one of our links, at no
+            extra cost to you. As an Amazon Associate, Scout earns from qualifying purchases,
+            and we participate in other retailer affiliate programs on the same basis.
+          </p>
+          <p>
+            That commission never changes what we show you. Scout always surfaces the true
+            cheapest option across retailers, even when it is not the one that pays us.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap row">
+      <div>Scout is in active development. We are building it now.</div>
+      <div>Questions? <a href="mailto:testsbrent@gmail.com">Get in touch</a> &nbsp;·&nbsp; &copy; 2026 Scout</div>
+    </div>
+  </footer>
+</body>
+</html>
